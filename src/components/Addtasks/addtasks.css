@@ -1,0 +1,445 @@
+
+body {
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow-x: hidden; /* kill horizontal scroll globally */
+}
+  overflow-y: auto; /* ensure scrolling is enabled */
+}
+.inbox{
+  font-size: 100px;
+}
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+.gf {
+  height: 100%;
+  width: 100%;
+ display: flex;
+   flex: 1;
+   padding:0;
+   margin:0;   
+  background:transparent; /* root wrapper should stretch */
+}
+.maincontent.shifted {
+  transform: translateX(300px);
+  /* same width as sidebar */
+}
+.maincontent {
+  flex: 1;                  /* take all remaining space */
+  width: 100%;              /* full width */
+  display: flex;
+  background:transparent;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row-reverse;
+}
+
+.home-wrapper.dark-mode .maincontent{
+  background-color: black;
+}
+
+.todo {
+  width: 65%;       
+height: 100%;
+margin-left: 25%;
+  overflow-y: auto;
+  background:transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+  border-radius: 25px;
+  padding: 20px;
+  text-align: center;
+  box-sizing: border-box;
+
+border:1px solid white;
+overflow-x: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  border:1px solid rgb(255, 255, 255);
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+}
+
+.todo.show{
+  opacity: 1;
+  transform: translateY(0);
+}
+.todo.hide {
+  opacity: 0;
+  transform: translateY(-20px);
+  pointer-events: none; 
+}
+.todo h1,
+.todo h6,
+.todo pre {
+  margin: 0;
+  /* remove default margins */
+  padding: 0;
+}
+
+.todo pre {
+  white-space: pre-line;
+  /* allows line breaks but removes indent */
+}
+.todo:hover{
+  box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.6);
+  transform: translateY(-3px);
+  cursor: pointer;
+
+}
+.btn1 {
+  background-color: #6C63FF;
+  color: rgb(241, 241, 241);
+  font-family: 'Franklin Gothic Medium', ;
+  font-weight: 700;
+  border-radius: 8px;
+  margin-top: 20px;
+  margin-left: 20px;
+  cursor: pointer;
+  border: none;
+  height: 30px;
+  width: 159px;
+  margin-bottom: 20px;
+  z-index: 9999;
+}
+
+.prewritten {
+  text-align: center;
+  color: #4A4A4A;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.todo>.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.img {
+  height: 100px;
+  width: 100px;
+  background-color: #F0F0F0;
+}
+
+.home-wrapper.dark-mode {
+ background-color: wheat;
+
+  color: white;
+
+}
+
+.home-wrapper.dark-mode .navbar {
+  background-color: #0e0d0d;
+
+}
+
+.home-wrapper.dark-mode .todo {
+  background-color: #4A4A4A;
+}
+
+.home-wrapper.dark-mode .prewritten {
+  color: white;
+}
+
+.home-wrapper.dark-mode .img {
+  background-color: #4A4A4A;
+
+}
+
+.addtasks {
+  display: flex;
+  flex: 1;
+  flex-direction: column;   /* stack children vertically */
+  height: 100%;             /* ensure it takes full height */
+  width: 100%;              /* ensure full width */
+  background:transparent;
+}
+.home-wrapper.dark-mode .addtasks{
+  background-color: black;
+}
+.add-task {
+  margin-top: 20px;       /* stick near the top */
+  left: 50%;    
+  display: flex;  /* center horizontally */
+
+  transition: opacity 0.4s ease, transform 0.4s ease;
+transform:translateX(-150%);
+
+}
+
+.add-task.show{
+  opacity: 1;
+transform:translate(0%,0%)
+}
+
+.add-task h1 {
+  font-family: Arial, Helvetica, sans-serif
+}
+
+.addtaskhover {
+  background-color: white;
+  height: 25vh;
+  width: 80vh;
+  border-radius: 12px;
+  box-shadow: 0 0 20px 4px rgba(108, 99, 255, 0.4);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  max-width: 80vh;
+  box-sizing: border-box;
+
+  transition: all 0.3s ease;
+ 
+ 
+}
+.addtaskhover:hover{
+    box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.6);
+  transform: translateY(-3px);
+}
+.addtaskhover.show{
+ 
+    opacity: 1;
+}
+.parentaddtask {
+
+
+  justify-content: center;
+  flex-direction: column;
+  max-width: 80vh;
+  height: 25vh;;
+  background-color: rgb(0, 0, 0);
+border-radius: 12px;
+ transition: all 0.3s ease;
+}
+.parentaddtask.show{
+  transform:translate(50%,50%);
+    opacity: 1;
+    background-color: white;
+}
+.overlay{
+  position: fixed;
+  display: flex;
+
+  height: 100vh;
+  width: 100%;
+   transition: all 0.3s ease;
+}
+
+.div1 {
+  background-color: rgb(255, 255, 255);
+  height: 30%;
+  border-radius: 12px;
+  width: 100%;
+  
+  display: flex;
+  align-items: center;
+
+}
+
+.in1 {
+  background-color: white;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: larger;
+  font-weight: 600;
+  padding:19px;
+  color:#414040;
+
+}
+
+.div2 {
+  border-radius: 12px;
+  box-sizing: border-box;
+  background-color: pink;
+  width: 100%;
+  height: 20%;
+display: flex;
+}
+
+.in2 {
+  background-color: white;
+  width: 100%;
+  height: 100%;
+  color:#4A4A4A;
+
+  border: none;
+  outline: none;
+  display: flex;
+  align-items: center;
+  padding:10px;
+  font-size: medium;
+}
+.in2::placeholder{
+  font-size:small
+}
+.div3 {
+  width: 100%;
+  background-color: white;
+  height: 20%;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+ flex-direction: row;  /* evenly distribute */
+  gap: 22px;    
+    box-sizing: border-box;
+
+}
+
+.div4 {
+  background-color: rgb(255, 255, 255);
+  width: 100%;
+  height: 30%;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+ flex-direction: row-reverse;
+}
+
+.date {
+background-color:#b3b1b1;
+border-radius: 4px;
+border:1px solid white;
+border-color:white;
+height: 70%;
+width: 60px;
+padding:4px;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+cursor: pointer;
+margin-left:12px;
+
+}
+.addtaskhover, 
+.addtaskhover * {
+  box-sizing: border-box;
+}
+
+
+.date:hover{
+  border-color: #ffffff;
+
+  box-shadow: 0 0 5px rgba(106, 90, 205, 0.5);
+}
+#priority{
+height: 70%;
+width: max-content;
+padding:4px;
+border: none;
+cursor: pointer;
+background-color:#b3b1b1;
+border-radius: 4px;
+border: 1px solid white;
+}
+.priority option {
+  cursor: pointer;
+background-color:#b3b1b1;
+border-radius: 10px;
+border: 1px solid white;
+}
+select:hover {
+  border-color: #6a5acd;
+  box-shadow: 0 0 5px rgba(106, 90, 205, 0.5);
+}
+hr {
+  border: none;             /* remove default */
+  height: 0.5px;              /* thickness */
+  background-color: #bdbdbd;  /* purple line */
+  margin: 15px 0;           /* spacing */
+  width: 100%;
+ align-self: stretch;
+  margin-top: 0px;
+  margin-bottom:1px;
+}
+.cancel {
+  margin-right: 2%;
+}
+.button{
+  margin-right: 2%;
+}
+.cancel button{
+  background-color: red;
+  height: 30px;
+  width: 80px;
+  margin-right:3%;
+  border-radius:5px;
+  text-decoration: none;
+  border:none;
+  color:white;
+  cursor:pointer;
+}
+.button button:hover{
+  background-color: #d2d1d1;
+}
+.button button{
+    background-color: #efe7e7;
+  height: 30px;
+  width: 80px;
+  margin-right:2%;
+   border-radius:5px;
+     text-decoration: none;
+  border:none;
+  color:rgb(52, 50, 50);
+  cursor:pointer;
+}
+#tag{
+height: 70%;
+width: max-content;
+padding:4px;
+border: none;
+cursor: pointer;
+background-color:#b3b1b1;
+border-radius: 4px;
+border: 1px solid white;
+}
+.tag option {
+  cursor: pointer;
+background-color:#b3b1b1;
+border-radius: 10px;
+border: 1px solid white;
+}
+
+.home-wrapper.dark-mode .addtaskhover .div1 .in1{
+  background-color: #1E1E1E;
+color:white;
+font-size: large;
+  border-radius: 3.5px;    /* so the background shows around the input */
+}
+.home-wrapper.dark-mode .addtaskhover .div2 .in2{
+  background-color:#1E1E1E;
+  color:white;
+font-size: large;
+}
+.home-wrapper.dark-mode .addtaskhover .div3 {
+  background-color: #1E1E1E;
+}
+.home-wrapper.dark-mode .addtaskhover .div4{
+  background-color: #1E1E1E;
+  border-radius: 3.5px;
+}
+.home-wrapper.dark-mode .addtaskhover {
+  background-color: #1E1E1E;
+}
+.home-wrapper.dark-mode .div1{
+    background-color: #1E1E1E;
+}
+.home-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+}

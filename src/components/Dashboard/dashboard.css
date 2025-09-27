@@ -1,0 +1,400 @@
+*{
+    margin:0;
+    padding:0;
+
+
+}
+body {
+  background: linear-gradient(120deg, #84fab0, #8fd3f4, #a1c4fd);
+  background-size: 300% 300%;   /* zoom for animation effect */
+  animation: gradientShift 12s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.dash{
+    display:grid;
+    grid-template-rows: 0fr 0fr 0fr;
+    gap:20px;
+    padding:20px;
+    width: 100%;
+
+    overflow: hidden;
+    box-sizing: border-box;
+    border-radius: 19px;
+    margin-top:0%;
+
+  background: transparent;
+  border: 1px solid white;
+}
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 20px;
+height:30%;
+  text-align: start;
+
+  text-align: center;
+}
+.insights {
+  display: grid;
+  grid-template-columns: 2fr 1fr; 
+  gap: 20px;
+  height: 40%; 
+    text-align: start;
+}
+
+.weekly-progress {
+  background: #fff5e6;
+  border-radius: 12px;
+
+  padding: 20px;
+}
+.mainlayout.dark-mode .weekly-progress{
+  background-color:#FDE68A;
+}
+.mainlayout.dark-mode .streak{
+  background-color: #FCA5A5;
+}
+.mainlayout.dark-mode .best-day{
+  background-color: #FCD34D;
+}
+.mainlayout.dark-mode .productivity-score{
+  background-color: #A78BFA;
+}
+.mainlayout.dark-mode .motivation{
+  background-color: #38BDF8;
+}
+.mainlayout.dark-mode .growth{
+  background-color: #34D399;
+}
+.mainlayout.dark-mode .overdue-tasks{
+  background-color: #EF4444;
+}
+.mainlayout.dark-mode .motivation-quote{
+  background-color: #38BDF8;
+}
+.streaks-bestday {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 20px;
+}
+
+.streaks-bestday .card {
+  background: #fff5e6;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.niggafication{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  text-align: start;
+  gap:20px;
+}
+
+
+
+.niggafication .card {
+  background: #f0fdf4;
+  border-radius: 12px;
+  padding: 20px;
+  width: 100%;
+   overflow-wrap: break-word;
+   max-width: 100%;
+   box-sizing: border-box;
+}
+----------------------------------------------------------------------------------
+
+.div.hero-stats{
+    text-align: center;
+}
+.maindash{
+  display:grid;
+
+  gap:20px;
+  padding:100px;
+  height: max-content;
+  box-sizing: border-box;
+
+
+  width: 100%;
+  align-content: center;
+align-items: center;
+color:black;
+  margin-top:30px;
+}
+.maindash > * {
+  width: 100%;
+}
+.maindashchild{
+
+  width: 100%;
+align-items: center;
+border:1px solid white;
+box-shadow: 0 3px 4px rgb(179, 176, 176);
+border-radius:19px;
+padding:30px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+}
+.heading{
+color:rgb(0, 0, 0);
+font-size: larger;
+font-weight: 900;
+font-size: 50px;
+padding-bottom:20px;
+  text-align: start;
+  display: flex;
+align-items: flex-start;
+
+background: linear-gradient(90deg, #f5f5f5, #b3b3b3, #e0e0e0, #8c8c8c);
+  -webkit-background-clip: text; /* Chrome, Safari */
+  -webkit-text-fill-color: transparent;
+  background-clip: text; /* Standard */
+
+}
+.head{
+  margin-top:0%;
+  
+}
+
+.home-wrapper.dark-mode .heading{
+  color:white;
+}
+.mainlayout.dark-mode .maindash{
+  background:transparent;
+}
+
+.top-stats{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap:40px;
+  text-align: start;
+
+ background: transparent;
+
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  
+}
+.analytics{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap:20px;
+  height: 200px;
+  height: 300px;
+ background: transparent;
+}.top-stats .tasks-today {
+  background-color: rgb(187, 222, 251);
+}
+.right{
+display: grid; 
+grid-template-rows: 1fr 1fr;
+  gap:20px;
+}
+
+.row-top {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 20px;
+}
+.row-bottom {
+  display: grid;
+  flex: 1; /* take remaining space */
+}
+
+
+.top-stats .avg-tasks {
+  background-color: rgb(255, 224, 178);
+}
+.mainlayout.dark-mode.dark-mode .analytics{
+  background-color: black;
+}
+.top-stats .completion-rate {
+  background-color: rgb(200, 230, 201);
+}
+
+.top-stats .due {
+  background-color: rgb(255, 205, 210);
+}
+
+.planner .calendar {
+  background-color: rgb(227, 242, 253);
+}
+
+.planner .agenda {
+  background-color: rgb(255, 236, 179);
+}
+
+.planner .pomodoro {
+  background-color: rgb(239, 154, 154);
+}
+
+.gamification .achievements {
+  background-color: rgb(200, 230, 201);
+}
+
+.gamification .xp-level {
+  background-color: rgb(255, 245, 157);
+}
+
+.gamification .quote {
+  background-color: rgb(225, 245, 254);
+}
+
+.analytics .productivity-trend {
+  background-color: rgb(197, 202, 233);
+}
+
+.analytics .category-breakdown {
+  background-color: rgb(255, 224, 178);
+}
+
+.planner{
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap:30px;
+  height: 400px;
+ background: transparent;
+   padding:20px;
+
+}
+.middle {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+
+.middle .agenda,
+.middle .pomodoro {
+
+  display: flex;
+
+height: 100%;
+  color: white;
+  border-radius: 12px;
+}
+
+.card {
+  text-align: start;
+  border-radius: 12px;
+  padding: 20px;
+  gap:20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  border:1px solid rgb(255, 255, 255);
+border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.top-stats .card{
+  transition: all 0.3s ease; /* smooth animation */
+  box-shadow: 2px 2px 3px rgba(255, 255, 255, 0.6); 
+  width: 200px;
+  
+}
+.card:hover {
+  box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.6);
+  transform: translateY(-3px); /* optional lift effect */
+}
+.top-stats .card {
+  height: 120px;   /* fixed height for uniform look */
+  display: flex;
+    align-items: flex-start;
+  justify-content: center; 
+  padding-top: 10px; 
+ text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+
+  border-radius: 12px;
+
+}
+
+
+.mainlayout.dark-mode.dark-mode .gamification{
+  background-color: black;
+}
+.mainlayout.dark-mode.dark-mode .planner{
+  background-color: black;
+}
+.mainlayout.dark-mode.dark-mode .top-stats{
+  background-color: black;
+  color:white;
+}
+.mainlayout.dark-mode.dark-mode .tasks-today {
+  background: #1565c0; /* deep blue */
+  color: #e0f2fe;
+}
+.mainlayout.dark-mode.dark-mode .sidenav{
+  background-color: black;
+  
+}
+.mainlayout.dark-mode.dark-mode .avg-tasks {
+  background-color: #ef6c00; /* orange */
+    color: #e0f2fe;
+}
+
+.mainlayout.dark-mode.dark-mode .completion-rate {
+  background: #2e7d32;
+    color: #e0f2fe;
+}
+
+.mainlayout.dark-mode.dark-mode .due {
+  background: #c62828; /* red */
+    color: #e0f2fe;
+}
+
+.mainlayout.dark-mode.dark-mode .quote{
+  background-color: #4527a0; /* purple */
+  color: #d1c4e9;
+}
+.mainlayout.dark-mode.dark-mode .calendar {
+  background-color: #0f172a; /* dark navy/blue-gray */
+  color: #e2e8f0;           /* soft light gray */
+}
+
+.mainlayout.dark-mode.dark-mode .agenda {
+  background-color: #1e293b; /* slate */
+  color: #f1f5f9;
+}
+
+.mainlayout.dark-mode.dark-mode .pomodoro {
+  background-color: #334155; /* steel blue */
+  color: #f8fafc;
+}
+
+.mainlayout.dark-mode.dark-mode .achievements {
+  background-color: #1e3a8a; /* deep royal blue */
+  color: #dbeafe;
+}
+
+.mainlayout.dark-mode.dark-mode .xp-level {
+  background-color: #0369a1; /* rich cyan-blue */
+  color: #e0f2fe;
+}
+
+.mainlayout.dark-mode.dark-mode .quote {
+  background-color: #4f46e5; /* indigo */
+  color: #e0e7ff;
+}
+
+.mainlayout.dark-mode.dark-mode .productivity-trend {
+  background-color: #7e22ce; /* violet */
+  color: #f3e8ff;
+}
+
+.mainlayout.dark-mode.dark-mode .category-breakdown {
+  background-color: #be123c; /* strong crimson */
+  color: #ffe4e6;
+}
